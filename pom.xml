@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.KKMalysa</groupId>
-    <artifactId>ClamTransactions</artifactId>
+    <artifactId>ClaimTransactions</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>ClamTransactions</name>
     <description>ClamTransactions</description>

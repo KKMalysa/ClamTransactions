@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ClamTransactionsApplication {
+public class ClaimTransactionsApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(ClamTransactionsApplication.class, args);
+        SpringApplication.run(ClaimTransactionsApplication.class, args);
     }
 
 }
